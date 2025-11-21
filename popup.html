@@ -1,0 +1,31 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <link rel="stylesheet" href="popup.css" />
+    <title>AI Phishing Detector</title>
+  </head>
+  <body>
+    <div id="app">
+      <h2>AI Phishing Detector</h2>
+      
+      <div class="input-section">
+        <label for="urlInput">Enter URL to check:</label>
+        <input type="text" id="urlInput" placeholder="https://example.com" />
+        <button id="checkUrlBtn">Check URL</button>
+      </div>
+      
+      <div class="divider">OR</div>
+      
+      <button id="scanBtn">Scan current tab</button>
+      
+      <div id="results">
+        <div id="status" class="safe">No scan yet</div>
+        <div id="score">—</div>
+        <div id="details"></div>
+      </div>
+    </div>
+    <script src="popup.js"></script>
+  </body>
+</html>

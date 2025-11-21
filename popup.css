@@ -1,0 +1,29 @@
+:root{
+  --safe:#2ecc71;
+  --suspicious:#f39c12;
+  --danger:#e74c3c;
+  --bg:#ffffff;
+  --text:#222222;
+  --border:#ddd;
+}
+body{font-family:Arial,Helvetica,sans-serif;background:var(--bg);color:var(--text);width:320px;padding:16px;margin:0}
+#app h2{margin:0 0 16px 0;font-size:18px;text-align:center}
+.input-section{margin-bottom:16px}
+.input-section label{display:block;font-size:13px;margin-bottom:6px;font-weight:600}
+#urlInput{width:100%;padding:8px;border:1px solid var(--border);border-radius:4px;font-size:14px;box-sizing:border-box;margin-bottom:8px}
+#urlInput:focus{outline:none;border-color:#0066cc}
+#checkUrlBtn{width:100%;padding:10px;border-radius:6px;border:none;background:#0066cc;color:#fff;cursor:pointer;font-weight:600;font-size:14px}
+#checkUrlBtn:hover{background:#0052a3}
+.divider{text-align:center;margin:16px 0;color:#999;font-size:12px;position:relative}
+.divider::before,.divider::after{content:'';position:absolute;top:50%;width:40%;height:1px;background:#ddd}
+.divider::before{left:0}
+.divider::after{right:0}
+#scanBtn{width:100%;padding:10px;border-radius:6px;border:none;background:#666;color:#fff;cursor:pointer;font-weight:600;font-size:14px;margin-bottom:16px}
+#scanBtn:hover{background:#555}
+#results{margin-top:16px}
+#status{padding:12px;border-radius:6px;margin-bottom:10px;font-weight:700;font-size:15px;text-align:center}
+.safe{background:linear-gradient(90deg,#2ecc71,#7bed9f);color:#fff}
+.dangerous{background:linear-gradient(90deg,#e74c3c,#ff8f8f);color:#fff;border:2px solid #c0392b;animation:pulse 2s infinite}
+#score{font-size:16px;margin-bottom:8px;text-align:center;font-weight:700;color:#333}
+#details{margin-top:8px;font-size:11px;color:#555;max-height:120px;overflow-y:auto;background:#f9f9f9;padding:8px;border-radius:4px;word-break:break-all;line-height:1.5}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:0.85}}
